@@ -118,3 +118,5 @@
 - 고교내신 (등급제)
 - 대학별 다양한 전형
 ```
+
+![image](https://postfiles.pstatic.net/MjAyMDExMDJfMTI5/MDAxNjA0Mjk4NjA5MTcw.bnGgeAJThbV4psRRRRMYMrsXNV4I65qtttGxWBDnU8Ug.Gdpx7yEB5r8KR5BIXzL2nYDX5xCH02V6yZgFAJw3UHsg.JPEG.wisconsin_edu/5.jpg?type=w773)
