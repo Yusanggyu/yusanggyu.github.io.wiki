@@ -1,3 +1,13 @@
+```
+if (message === "틀렸습니다!") {
+        const currentQuizData = quizData[currentQuestion];
+        const correctAnswerElement = document.createElement("p");
+        correctAnswerElement.textContent = `정답은 "${currentQuizData.correctAnswer}" 입니다.`;
+        correctAnswerElement.style.color = "#fff";
+        optionsContainer.appendChild(correctAnswerElement);
+    }
+```
+
 # 대학 입시 제도
 우리나라 대학 입시 제도는 많은 변천과정을 거쳤다.  
 > `국가고사`    : 국가에서 주관  
