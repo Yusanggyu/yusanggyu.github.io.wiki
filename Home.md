@@ -1,4 +1,11 @@
-```
+```javascript
+function showAnswerResult(message, color) {
+    questionElement.textContent = "";
+    optionsContainer.innerHTML = "";
+    quizcontainer.style.backgroundColor = color;
+    questionElement.textContent = message;
+    questionElement.style.color = "#fff";
+
 if (message === "틀렸습니다!") {
         const currentQuizData = quizData[currentQuestion];
         const correctAnswerElement = document.createElement("p");
